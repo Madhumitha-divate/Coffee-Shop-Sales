@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard, backed by SQL queries, that analyzes **149,116 transactions** from a 3-store coffee shop chain (January to June 2023). It answers: **What sells, where, and when, and where can the business improve?**
 
-![Dashboard](dashboard/dashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
 ## 🎯 Business Questions
 1. How are total sales, orders and quantity sold changing month over month?
@@ -28,10 +28,14 @@ Power BI (DAX, Power Query) · SQL (MySQL) · Excel
 ## 📁 Repository Structure
 ```
 ├── README.md
-├── coffee_shop_kpi_queries.sql
-├── coffee shop sales.pbix
-├── Coffee Shop Sales.xlsx
-└── (dashboard screenshots)
+├── sql/
+│   └── coffee_shop_kpi_queries.sql    ← all KPI and dashboard queries, commented
+├── dashboard/
+│   └── coffee shop sales.pbix
+├── data/
+│   └── Coffee Shop Sales.xlsx
+└── screenshots/
+```
 
 ## 📊 Dashboard Features
 - **KPI cards**: total sales, total orders, total quantity sold, each with month-over-month change
@@ -43,7 +47,7 @@ Power BI (DAX, Power Query) · SQL (MySQL) · Excel
 - **Day × hour heat map** to find peak trading times
 
 ## 🧮 SQL
-All queries are in ['coffee_shop_kpi_queries.sql`](coffee_shop_kpi_queries.sql). They use aggregations, `CASE` statements, subqueries and window functions: `LAG()` for month-over-month change and `AVG() OVER ()` to flag days above or below the average.
+All queries are in [`sql/coffee_shop_kpi_queries.sql`](sql/coffee_shop_kpi_queries.sql). They use aggregations, `CASE` statements, subqueries and window functions: `LAG()` for month-over-month change and `AVG() OVER ()` to flag days above or below the average.
 
 Example: total sales for June 2023
 ```sql
@@ -86,7 +90,7 @@ WHERE transaction_date >= '2023-06-01'
 ## ▶️ How to Use
 1. Open `dashboard/coffee shop sales.pbix` in Power BI Desktop.
 2. Use the month filter and hover over the charts for details.
-3. Run `coffee_shop_kpi_queries.sql` in MySQL after loading `Coffee Shop Sales.xlsx` into a table named `coffeeshop`.
+3. Run `sql/coffee_shop_kpi_queries.sql` in MySQL after loading `Coffee Shop Sales.xlsx` into a table named `coffeeshop`.
 
 ## 👤 Author
 **Madhumitha Divate**
