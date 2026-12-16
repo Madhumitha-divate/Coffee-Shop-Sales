@@ -2,8 +2,16 @@
 
 An interactive Power BI dashboard, backed by SQL queries, that analyzes **149,116 transactions** from a 3-store coffee shop chain (January to June 2023). It answers: **What sells, where, and when, and where can the business improve?**
 
-![Dashboard](dashboard/Coffee Summary.png)
+## 📸 Dashboard Preview
 
+![Coffee Dashboard](Dashboard/Coffee-Dashboard.png)
+
+| | |
+|---|---|
+| ![Coffee Summary](Dashboard/Coffee%20Summary.png) | ![Calendar Tooltip](Dashboard/TootTip%20Calendar.png) |
+| ![Tooltip](Dashboard/Toot%20tips%202.png) | |
+
+[📸 View all screenshots](Dashboard)
 ## 🎯 Business Questions
 1. How are total sales, orders and quantity sold changing month over month?
 2. Which products and categories drive revenue?
