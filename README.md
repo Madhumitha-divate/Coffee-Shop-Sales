@@ -47,7 +47,7 @@ Power BI (DAX, Power Query) · SQL (MySQL) · Excel
 - **Day × hour heat map** to find peak trading times
 
 ## 🧮 SQL
-All queries are in [`sql/coffee_shop_kpi_queries.sql`](sql/coffee_shop_kpi_queries.sql). They use aggregations, `CASE` statements, subqueries and window functions: `LAG()` for month-over-month change and `AVG() OVER ()` to flag days above or below the average.
+All queries are in [`coffee_shop_kpi_queries.sql`](coffee_shop_kpi_queries.sql). They use aggregations, `CASE` statements, subqueries and window functions: `LAG()` for month-over-month change and `AVG() OVER ()` to flag days above or below the average.
 
 Example: total sales for June 2023
 ```sql
