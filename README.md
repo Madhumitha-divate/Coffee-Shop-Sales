@@ -98,7 +98,7 @@ WHERE transaction_date >= '2023-06-01'
 ## ▶️ How to Use
 1. Open `dashboard/coffee shop sales.pbix` in Power BI Desktop.
 2. Use the month filter and hover over the charts for details.
-3. Run `sql/coffee_shop_kpi_queries.sql` in MySQL after loading `Coffee Shop Sales.xlsx` into a table named `coffeeshop`.
+3. Run `coffee_shop_kpi_queries.sql` in MySQL after loading `Coffee Shop Sales.xlsx` into a table named `coffeeshop`.
 
 ## 👤 Author
 **Madhumitha Divate**
