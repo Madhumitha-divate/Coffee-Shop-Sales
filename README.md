@@ -4,7 +4,7 @@ An interactive Power BI dashboard, backed by SQL queries, that analyzes **149,11
 
 ## 📸 Dashboard Preview
 
-![Coffee Dashboard](Dashboard/Coffee-Dashboard.png)
+![Coffee Dashboard](Dashboard/Demo vedio.mp4)
 
 | | |
 |---|---|
