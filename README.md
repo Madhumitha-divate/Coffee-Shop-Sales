@@ -34,13 +34,10 @@ Power BI (DAX, Power Query) · SQL (MySQL) · Excel
 ## 📁 Repository Structure
 ```
 ├── README.md
-├── sql/
-│   └── coffee_shop_kpi_queries.sql    ← all KPI and dashboard queries, commented
-├── dashboard/
-│   └── coffee shop sales.pbix
-├── data/
-│   └── Coffee Shop Sales.xlsx
-└── screenshots/
+├── coffee_shop_kpi_queries.sql
+├── coffe shop sales.pbix
+├── Coffee Shop Sales.xlsx
+└── Dashboard/
 ```
 
 ## 📊 Dashboard Features
