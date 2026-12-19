@@ -8,11 +8,6 @@ An interactive Power BI dashboard, backed by SQL queries, that analyzes **149,11
 ![Coffee Summary](Dashboard/Coffee%20Summary%20Feb%20Month.png)
 [📸 View all screenshots](Dashboard)
 
-## 🎥 Demo Video
-[![Watch the demo](Dashboard/Coffee%20Summary%20Feb%20Month.png)]("C:\original Data\coffe shop sales\Demo vedio.mp4")
-
-▶ Click the image to watch the dashboard demo.
-
 ## 🎯 Business Questions
 1. How are total sales, orders and quantity sold changing month over month?
 2. Which products and categories drive revenue?
