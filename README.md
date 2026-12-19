@@ -84,6 +84,11 @@ WHERE transaction_date >= '2023-06-01'
 **5. The three stores are evenly matched**
 - Hell's Kitchen 33.8%, Astoria 33.2%, Lower Manhattan 32.9% of total sales. The difference between stores is in *when* they sell (see finding 3), not how much.
 
+**Stores peak at different hours**
+- *What happened:* Hell's Kitchen and Lower Manhattan peak at 9 AM, while Astoria peaks at 10 AM. The overall 10 AM peak is a blend of the three stores.
+- *Why it matters:* One staffing rota for all three stores may not fit each store's demand.
+- *What to do:* Plan morning shifts per store, and confirm with cost and staffing data.
+- 
 ## ⚠️ Limitations
 - Only six months of data (Jan to Jun 2023), so yearly seasonality can't be judged.
 - There is no cost or profit data, so recommendations are based on sales only and should be confirmed with the business.
