@@ -6,8 +6,6 @@ An interactive Power BI dashboard, backed by SQL queries, that analyzes **149,11
 
 ![Coffee Summary](Dashboard/Coffee%20Summary%20Jan%20month.png)
 ![Coffee Summary](Dashboard/Coffee%20Summary%20Feb%20Month.png)
-![Calendar Tooltip](Dashboard/TootTip%20Calendar.png)
-![Tooltip](Dashboard/Toot%20tips%202.png)
 
 [📸 View all screenshots](Dashboard)
 ## 🎯 Business Questions
