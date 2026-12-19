@@ -33,7 +33,7 @@ Power BI (DAX, Power Query) · SQL (MySQL) · Excel
 ```
 ├── README.md
 ├── coffee_shop_kpi_queries.sql
-├── coffe shop sales.pbix
+├── coffee shop sales.pbix
 ├── Coffee Shop Sales.xlsx
 └── Dashboard/
 ```
@@ -67,7 +67,7 @@ WHERE transaction_date >= '2023-06-01'
 - *What to do:* Compare with more months of data to check whether June's slowdown is a trend or a one-off.
 
 **2. The morning rush drives nearly half of sales**
-- *What happened:* 7 to 10 AM brings in about 46% of all sales, and 10 AM is the single busiest hour.
+- *What happened: 7 to 10 AM brings in about 46% of all sales, and 10 AM is the busiest hour in 5 of    6 months (9 AM in January).
 - *Why it matters:* Staffing and stock matter most before 11 AM.
 - *What to do:* Make sure the morning shift is fully staffed and the best-selling items (coffee is 38.6% of sales, tea 28.1%) are always in stock.
 
