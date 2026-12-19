@@ -5,12 +5,10 @@ An interactive Power BI dashboard, backed by SQL queries, that analyzes **149,11
 ## 📸 Dashboard Preview
 
 ### Main dashboard (v2)
-![Coffee Summary Jan](Dashboard/summary_jan.png)
-![Coffee Summary Feb](Dashboard/summary_feb.png)
-
-### Tooltips
-![Calendar Tooltip](Dashboard/tooltip_calendar.png)
-![Day and Hour Tooltip](Dashboard/tooltip_hours.png)
+![Coffee Summary](Dashboard/Coffee%20Summary%202Jan%20month.png)
+![Coffee Summary](Dashboard/Coffee%20Summary%20Feb%20Month.png)
+![Calendar Tooltip](Dashboard/TootTip%20Calendar.png)
+![Tooltip](Dashboard/Toot%20tips%202.png)
 
 [📸 View all screenshots](Dashboard)
 ## 🎯 Business Questions
